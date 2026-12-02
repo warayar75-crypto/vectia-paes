@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vectia - MVP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="brand">
+      <h1>Vectia</h1>
+      <p>Dirección con sentido para avanzar en tu camino PAES</p>
+    </section>
+
+    <section class="phone" aria-live="polite">
+      <div class="screen active" id="login">
+        <h2>Ingreso estudiante</h2>
+        <label>Correo institucional</label>
+        <input value="estudiante@demo.cl" aria-label="Correo institucional">
+        <label>Contraseña</label>
+        <input type="password" value="123456" aria-label="Contraseña">
+        <button data-go="home">Ingresar</button>
+        <p class="hint">Demo académica con datos ficticios.</p>
+      </div>
+
+      <div class="screen" id="home">
+        <h2>Hola, estudiante</h2>
+        <div class="card"><strong>Próximo objetivo</strong><span>Interpretación de gráficos</span></div>
+        <h3>Semáforo de habilidades</h3>
+        <div class="skill"><span>Modelar</span><b class="ok">82%</b></div>
+        <div class="skill"><span>Representar</span><b class="mid">64%</b></div>
+        <div class="skill"><span>Analizar evidencia</span><b class="low">40%</b></div>
+        <button data-go="route">Ver ruta semanal</button>
+      </div>
+
+      <div class="screen" id="route">
+        <h2>Ruta semanal</h2>
+        <ol class="route">
+          <li class="done">Revisar error del ensayo</li>
+          <li class="current">Microactividad: gráfico v-t</li>
+          <li>Retroalimentación breve</li>
+          <li>Reevaluación</li>
+        </ol>
+        <button data-go="activity">Comenzar actividad</button>
+        <button class="secondary" data-go="home">Volver</button>
+      </div>
+
+      <div class="screen" id="activity">
+        <h2>Microactividad</h2>
+        <p>En un gráfico velocidad-tiempo, ¿qué representa la pendiente?</p>
+        <button class="answer" data-answer="bad">Desplazamiento</button>
+        <button class="answer" data-answer="ok">Aceleración</button>
+        <button class="answer" data-answer="bad">Rapidez media</button>
+        <div id="feedback" class="feedback">Selecciona una alternativa.</div>
+        <button data-go="progress">Ver progreso</button>
+      </div>
+
+      <div class="screen" id="progress">
+        <h2>Progreso</h2>
+        <div class="progress"><span style="width:70%"></span></div>
+        <p><strong>Ruta semanal:</strong> 70% completada</p>
+        <p><strong>Habilidad priorizada:</strong> Analizar evidencia</p>
+        <p><strong>Siguiente paso:</strong> reevaluación corta.</p>
+        <button data-go="home">Volver al inicio</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
